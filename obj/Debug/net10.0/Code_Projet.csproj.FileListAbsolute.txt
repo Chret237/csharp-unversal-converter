@@ -1,0 +1,14 @@
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\bin\Debug\net10.0\Code_Projet.exe
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\bin\Debug\net10.0\Code_Projet.deps.json
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\bin\Debug\net10.0\Code_Projet.runtimeconfig.json
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\bin\Debug\net10.0\Code_Projet.dll
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\bin\Debug\net10.0\Code_Projet.pdb
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\obj\Debug\net10.0\Code_Projet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\obj\Debug\net10.0\Code_Projet.AssemblyInfoInputs.cache
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\obj\Debug\net10.0\Code_Projet.AssemblyInfo.cs
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\obj\Debug\net10.0\Code_Projet.csproj.CoreCompileInputs.cache
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\obj\Debug\net10.0\Code_Projet.dll
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\obj\Debug\net10.0\refint\Code_Projet.dll
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\obj\Debug\net10.0\Code_Projet.pdb
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\obj\Debug\net10.0\Code_Projet.genruntimeconfig.cache
+C:\Users\kamde\Desktop\school\Niv_4\Second_semestre\C#\GROUPE_7_Projet7\KAMDEU_Chretien_FI_GLO4\Code_Projet\obj\Debug\net10.0\ref\Code_Projet.dll
